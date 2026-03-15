@@ -23,7 +23,7 @@ const About = () => {
                       Passionate horticulture professional with a B.Sc. in Botany and currently pursuing an M.Sc. in Horticulture Science and Garden Management. Skilled in gardening, kitchen gardening, plant consultancy, flower cultivation, cactus grafting, and sustainable plant care practices.
                     </p>
 
-                    <a download href="/darshita%20cv.pdf" className="button button--flex">
+                    <a download href="/cv.pdf" className="button button--flex">
                         Download CV
                         <svg
                 className="button__icon"

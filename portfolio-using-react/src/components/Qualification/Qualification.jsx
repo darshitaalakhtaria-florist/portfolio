@@ -3,7 +3,7 @@ import { Wrapper } from './Style'
 
 const Qualification = () => {
 
-    const [toggle, setToggle] = useState(1);
+    const [toggle, setToggle] = useState(2);
 
     const toggleTab = (index) => {
         setToggle(index);
@@ -29,6 +29,11 @@ const Qualification = () => {
                         <div className={toggle === 2 ? "qualification__button qualification__active button--flex" : "qualification__button button--flex"}
                             onClick={() => { toggleTab(2) }}>
                             <i className="uil uil-briefcase-alt qualification__icon"></i> Experience & Training
+                        </div>
+
+                        <div className={toggle === 3 ? "qualification__button qualification__active button--flex" : "qualification__button button--flex"}
+                            onClick={() => { toggleTab(3) }}>
+                            <i className="uil uil-file-alt qualification__icon"></i> Publications
                         </div>
                     </div>
 
@@ -234,6 +239,32 @@ const Qualification = () => {
                                     <div className="qualification__calendar">
                                         <i className="uil uil-calendar-alt"></i>2025
                                     </div>
+                                </div>
+
+                                <div>
+                                    <span className="qualification__rounder"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        {/* Publications Tab */}
+                        <div className={toggle === 3 ? "qualification__content qualification__content-active" : "qualification__content"}>
+                            <div className="qualification__data">
+                                <div>
+                                    <h3 className="qualification__title">A Review on Sustainable Horticultural Pest Management in Ornamental Plants with the Help of Plant-Based Latex</h3>
+                                    <span className="qualification__subtitle">Lakhtaria, D. (2025) &mdash; IJARESM</span>
+                                    <div className="qualification__calendar">
+                                        <i className="uil uil-calendar-alt"></i>2025
+                                    </div>
+                                    <a
+                                        href="https://www.ijaresm.com/a-review-on-sustainable-horticultural-pest-management-in-ornamental-plants-with-the-help-of-plant-based-latex"
+                                        target="_blank"
+                                        rel="noreferrer"
+                                        className="qualification__subtitle"
+                                        style={{ color: 'var(--first-color)', textDecoration: 'underline', display: 'inline-block', marginTop: '0.25rem' }}
+                                    >
+                                        View Publication <i className="uil uil-external-link-alt"></i>
+                                    </a>
                                 </div>
 
                                 <div>

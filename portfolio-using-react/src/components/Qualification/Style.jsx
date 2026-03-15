@@ -10,27 +10,45 @@ export const Wrapper = styled.div`
     display: flex;
     justify-content: center;
     margin-bottom: var(--mb-2);
+    background-color: var(--container-color);
+    border-radius: 2rem;
+    padding: 0.35rem;
+    gap: 0.25rem;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
 }
 
 .qualification__button {
-    font-size: var(--h3-font-size);
+    font-size: var(--small-font-size);
     font-weight: var(--font-medium);
-    color: var(--title-color);
-    margin: 0 var(--mb-1);
+    color: var(--text-color);
     cursor: pointer;
+    padding: 0.5rem 1.25rem;
+    border-radius: 1.5rem;
+    transition: background 0.3s, color 0.3s, box-shadow 0.3s;
+    white-space: nowrap;
 }
 
 .qualification__button:hover {
-    color: var(--title-dark-color);
+    color: var(--title-color);
 }
 
 .qualification__icon{
-    font-size: 1.8rem;
-    margin-right: var(--mb-0-25);
+    font-size: 1.1rem;
+    margin-right: 0.4rem;
+    vertical-align: middle;
 }
 
 .qualification__active{
-    color: var(--title-color-dark);
+    background-color: var(--title-color);
+    color: #fff !important;
+    box-shadow: 0 2px 10px rgba(30, 90, 45, 0.25);
+}
+
+.qualification__active:hover {
+    color: #fff !important;
 }
 
 .qualification__sections {
