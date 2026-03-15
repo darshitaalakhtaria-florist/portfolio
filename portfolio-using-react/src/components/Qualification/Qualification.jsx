@@ -75,7 +75,7 @@ const Qualification = () => {
                             <div className="qualification__data">
                                 <div>
                                     <h3 className="qualification__title">Horticultural Field Research Visits</h3>
-                                    <span className="qualification__subtitle">Sutara, Navsari, Surat (VNGU), Polo, Bonsai Art Gallery</span>
+                                    <span className="qualification__subtitle">Navsari, Surat (VNGU), Polo, Bonsai Art Gallery</span>
                                     <div className="qualification__calendar">
                                         <i className="uil uil-calendar-alt"></i>Ongoing Academic Engagement
                                     </div>

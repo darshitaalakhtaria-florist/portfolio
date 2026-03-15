@@ -34,7 +34,7 @@ export const projectsData = [
     {
       id: 5,
       image: Work3,
-      title: "Field Visits: Sutara, Navsari, Surat (VNGU), Polo, Bonsai Art Gallery",
+      title: "Field Visits: Navsari, Surat (VNGU), Polo, Bonsai Art Gallery",
       category: "field-visit",
       link: "#qualification",
     },
